@@ -116,7 +116,7 @@ This paper proposes ΔEnergy, a new OOD score for vision-language models that be
 
 # 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML2024</div><img src='images/croft.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML2024</div><img src='images/croft.png' alt="sym" style="width: 300px; height: 200px; object-fit: contain;"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
