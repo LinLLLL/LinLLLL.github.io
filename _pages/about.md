@@ -18,10 +18,11 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-My name is Lin Zhu. I received a B.S. degree in Statistics from Central South University, China, in 2019 and an M.S. degree in Statistics from Shandong University, China, in 2022. I am currently a final-year Ph.D. candidate in Computer Science and Technology at Shanghai Jiao Tong University, China, advised by Prof.[Nanyang Ye](https://ynysjtu.github.io/).
+My name is Lin Zhu. I received a B.S. degree in Statistics from Central South University, China, in 2019 and an M.S. degree in Statistics from Shandong University, China, in 2022. I recently completed my Ph.D in Computer Science and Technology at Shanghai Jiao Tong University, China, advised by Prof.[Nanyang Ye](https://ynysjtu.github.io/).
 
 My research interests include Multimodal Perception and Reasoning, Trustworthy AI, and Out-of-Distribution Generalization. I have published several papers on top machine learning journals and conferences, including TPAMI, IJCV, NeurIPS, ICML, ICLR, and AAAI.
 
+If you are interested in potential research collaborations, please feel free to contact me via email.
 
 
 # 👐 Recent Updates
@@ -41,7 +42,7 @@ My research interests include Multimodal Perception and Reasoning, Trustworthy A
 
 # 📝 Selected Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI</div><img src='images/infobound.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI</div><img src='images/infobound.png' alt="sym" style="width: 300px; height: 200px; object-fit: contain;"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -55,7 +56,7 @@ This paper addresses real-world scenarios where covariate shifts and semantic sh
 
 # 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI</div><img src='images/cfsm.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TPAMI</div><img src='images/cfsm.png' alt="sym" style="width: 300px; height: 200px; object-fit: contain;"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -70,7 +71,7 @@ This paper identifies the limitations of existing causality-inspired OOD general
 
 # 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR2025</div><img src='images/maskst.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR2025</div><img src='images/maskst.png' alt="sym" style="width: 300px; height: 200px; object-fit: contain;"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -85,7 +86,7 @@ This paper addresses content leakage in style-reference-based text-to-image diff
 
 # 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCV</div><img src='images/bayescal.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCV</div><img src='images/bayescal.png' alt="sym" style="width: 300px; height: 200px; object-fit: contain;"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -100,7 +101,7 @@ This paper studies few-shot two-dimensional OoD generalization under both correl
 
 # 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS2025</div><img src='images/deltaenergy.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS2025</div><img src='images/deltaenergy.png' alt="sym" style="width: 300px; height: 200px; object-fit: contain;"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
@@ -130,7 +131,7 @@ This paper studies how to fine-tune vision-language pre-trained models while pre
 
 # 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCV</div><img src='images/vlad.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCV</div><img src='images/vlad.png' alt="sym" style="width: 300px; height: 200px; object-fit: contain;"></div></div>
 <div class='paper-box-text' markdown="1">
 
 
