@@ -18,15 +18,16 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-My name is Lin Zhu. I received a B.S. degree in Statistics from Central South University, China, in 2019 and an M.S. degree in Statistics from Shandong University, China, in 2022. I recently completed my Ph.D in Computer Science and Technology at Shanghai Jiao Tong University, China, advised by Prof.[Nanyang Ye](https://ynysjtu.github.io/).
+I am Lin Zhu, a Senior Algorithm Engineer at Ant Group. I received a B.S. degree in Statistics from Central South University, China, in 2019 and an M.S. degree in Statistics from Shandong University, China, in 2022. I completed my Ph.D in Computer Science and Technology at Shanghai Jiao Tong University, China, in 2026, advised by Prof.[Nanyang Ye](https://ynysjtu.github.io/).
 
-My research interests include Multimodal Perception and Reasoning, Trustworthy AI, and Out-of-Distribution Generalization. I have published several papers on top machine learning journals and conferences, including TPAMI, IJCV, NeurIPS, ICML, ICLR, and AAAI.
+My research interests include AI Agents, Multimodal Perception and Reasoning, Trustworthy AI, and Out-of-Distribution Generalization. I have published several papers on top machine learning journals and conferences, including TPAMI, IJCV, NeurIPS, ICML, ICLR, and AAAI.
 
 If you are interested in potential research collaborations, please feel free to contact me via email.
 
 
 # 👐 Recent Updates
 
+- *2026.11*:  One extended paper [OODD++](https://link.springer.com/article/10.1007/s11263-026-03109-2) accepted to IJCV.  
 - *2026.01*: One journal paper [CFSM](https://ieeexplore.ieee.org/abstract/document/11345458) accepted to TPAMI. 
 - *2025.08*:  One journal paper [InfoBound](https://ieeexplore.ieee.org/abstract/document/11112669) accepted to TPAMI.  
 - *2025.09*:  One conference paper [DeltaEnergy](https://arxiv.org/pdf/2510.11296) accepted to NeurIPS2025. 
