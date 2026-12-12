@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Lin Zhu"
-description              : # "Acad-homepage "
+description              : # "Acad-homepage"
 repository               : "LinLLLL/acad-homepage.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,8 +23,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Lin Zhu"
   avatar           : "images/LINZHU.jpg"
-  bio              : "Shanghai Jiao Tong University"
-  location         : "Shanghai, China"
+  bio              : "Senior Algorithm Engineer @ Ant Group"
+  location         : "Hangzhou, China"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=SCHOLAR_ID&user=_kAniL4AAAAJ"
